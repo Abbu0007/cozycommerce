@@ -21,6 +21,7 @@
     "@reduxjs/toolkit": "^2.2.2",
     "@stripe/react-stripe-js": "^3.5.0",
     "@stripe/stripe-js": "^3.1.0",
+    "@tailwindcss/oxide-linux-x64-gnu": "^4.2.2",
     "@tippyjs/react": "^4.2.6",
     "algoliasearch": "^4.23.3",
     "axios": "^1.13.4",
